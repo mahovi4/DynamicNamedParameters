@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "WYoChavGiFqqakEtIfbLMfMZr75rstoEuKKOCBbSOpZRsoieRyONtsyZ4h2ParJbJPKTN3M3tBRFk+6BrpzrQg==",
+  "success": true,
+  "projectFilePath": "E:\\Махортов\\Макросы\\DynamicNamedParameters\\App\\App.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\User\\.nuget\\packages\\microsoft.xaml.behaviors.wpf\\1.1.77\\microsoft.xaml.behaviors.wpf.1.1.77.nupkg.sha512"
+  ],
+  "logs": []
+}

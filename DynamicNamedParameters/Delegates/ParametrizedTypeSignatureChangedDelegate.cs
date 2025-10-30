@@ -1,0 +1,5 @@
+﻿using DynamicNamedParameters.Interfaces;
+
+namespace DynamicNamedParameters.Delegates;
+
+public delegate void ParametrizedTypeSignatureChangedDelegate(IParametrizedType type);
